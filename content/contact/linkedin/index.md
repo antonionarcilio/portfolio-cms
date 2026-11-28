@@ -1,8 +1,8 @@
 ---
 aliases:
   - LinkedIn
-label: in/antonionarcilio
+label: in/antoniomascarenhas
 tooltip: Veja meu perfil no LinkedIn
-url: https://linkedin.com/in/antonionarcilio
+url: https://linkedin.com/in/antoniomascarenhas
 icon: link
 ---
