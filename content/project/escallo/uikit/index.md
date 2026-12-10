@@ -1,6 +1,6 @@
 ---
 aliases:
-  - UIKit
+  - Biblioteca de Componentes
 description: |-
   Biblioteca de componentes desenvolvida para padronização de interfaces, redução de inconsistências visuais entre aplicações e diminuição da dependência de bibliotecas externas, garantindo maior escalabilidade, manutenção e alinhamento ao Design System da empresa.
 

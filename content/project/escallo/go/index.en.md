@@ -1,6 +1,6 @@
 ---
 aliases:
-  - Go
+  - Escallo Essential
 description: |-
   Application built from scratch with the purpose of offering customers a leaner, more intuitive alternative to the main platform, reducing the complexity caused by the large number of settings, customizations, and available flows. I worked as a **Frontend Developer from the product's conception**, being responsible for the full implementation of the application and, later, for its maintenance and continuous evolution.
 

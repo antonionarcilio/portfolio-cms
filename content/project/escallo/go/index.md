@@ -1,6 +1,6 @@
 ---
 aliases:
-  - Go
+  - Escallo Essential
 description: |-
   Aplicação criada do zero com o propósito de oferecer aos clientes uma alternativa mais enxuta e intuitiva à plataforma principal, reduzindo a complexidade causada pela grande quantidade de configurações, personalizações e fluxos disponíveis. Atuei como **Frontend Developer desde a concepção do produto**, sendo responsável pela implementação integral da aplicação e, posteriormente, por sua manutenção e evolução contínua.
 

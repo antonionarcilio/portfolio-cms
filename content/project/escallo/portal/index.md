@@ -1,6 +1,6 @@
 ---
 aliases:
-  - Portal
+  - Portal do Cliente
 description: |-
   Aplicação desenvolvida para **centralizar o acesso às diferentes soluções do ecossistema da empresa**, permitindo que o usuário se autentique uma única vez e acesse produtos e funcionalidades de acordo com suas permissões. **Atuei como desenvolvedor frontend** ao longo do desenvolvimento, manutenção e evolução contínua do produto, contribuindo também com **UI/UX** na definição e melhoria de alguns fluxos e interfaces.
 
