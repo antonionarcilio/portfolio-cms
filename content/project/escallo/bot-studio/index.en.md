@@ -1,6 +1,6 @@
 ---
 aliases:
-  - Bot Studio
+  - Bot Builder
 description: |-
   Application developed to simplify the creation and configuration of bots through visual canvas flows.
 

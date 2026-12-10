@@ -1,6 +1,6 @@
 ---
 aliases:
-  - UIKit
+  - Component Library
 description: |-
   Component library developed to standardize interfaces, reduce visual inconsistencies between applications, and decrease dependency on external libraries, ensuring greater scalability, maintainability, and alignment with the company's Design System.
 

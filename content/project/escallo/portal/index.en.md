@@ -1,6 +1,6 @@
 ---
 aliases:
-  - Portal
+  - Customer Portal
 description: |-
   Application developed to **centralize access to different solutions in the company's ecosystem**, allowing the user to authenticate once and access products and features according to their permissions. **I worked as a frontend developer** throughout the development, maintenance, and continuous evolution of the product, also contributing to **UI/UX** in defining and improving some flows and interfaces.
 
