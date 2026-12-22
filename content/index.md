@@ -3,7 +3,7 @@ first_name: Antônio
 last_name: Mascarenhas
 cover: "[[antonio-pixel-art-250x250.jpeg]]"
 expertise_area:
-  - Frontend Software Engineer
+  - Engenheiro de Software Frontend
 bio: "[[content/about/index|Bio]]"
 seniority: "[[content/seniority/senior/index|Sênior]]"
 company:
